@@ -1,1 +1,160 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфоліо</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
+        body {
+            font-family: Garamond, sans-serif;
+            background-color: DarkSlateBlue; 
+            color: Indigo; 
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            gap: 15px; 
+        }
+
+        header, main, footer {
+            background-color:LightSteelBlue; 
+            border: 2px solid #7b2cbf; 
+            border-radius: 15px;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+            color: #4a0e78;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .credo {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #5a189a;
+        }
+        .content-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            gap: 40px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .photo-box {
+            width: 280px;
+            min-height: 320px;
+            background-color: LightSteelBlue; 
+            border: 2px solid #5a189a;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            font-size: 18px;
+            text-align: center;
+            overflow: hidden; 
+        }
+
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .info-box {
+            flex: 1;
+            background-color: #e0aaff; 
+            border-radius: 20px;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 25px;
+            font-size: 20px;
+        }
+
+        .info-box p strong {
+            color: #3c096c;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            color: #4a0e78;
+        }
+
+        @media (max-width: 768px) {
+            .content-wrapper {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .photo-box {
+                width: 100%;
+                max-width: 280px;
+            }
+
+            .info-box {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portfolio</h1>
+    </header>
+
+    <main>
+        <div class="credo">MY LIFE CREDO: "Never stop at what has been achieved!"»</div>
+
+        <div class="content-wrapper">
+    
+            <div class="photo-box">
+               
+               
+            </div>
+
+            <div class="info-box">
+                <p><strong>Name and surname:</strong> Kseniia Shevchun</p>
+                <p><strong>Date of birth:</strong> 28th of January 2010</p>
+                <p><strong>Place of study:</strong> Nizhyn liceum, linguistic grade</p>
+                <p><strong>Areas of Interest:</strong> drawing, languages, project managment</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        2026 © kseniia_shevchun
+    </footer>
+
+</body>
+</html>
+  <script src="script.js"></script>
+</body>
+
+</html>
