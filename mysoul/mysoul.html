@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Портфоліо</title>
+    <title>Portfolio — My soul</title>
     <style>
         * {
             box-sizing: border-box;
@@ -12,149 +12,209 @@
         }
 
         body {
-            font-family: Garamond, sans-serif;
-            background-color: DarkSlateBlue; 
-            color: Indigo; 
+            font-family: Arial, sans-serif;
+            background-color: #f8e8f8;
+            color: #2e1042;
             padding: 15px;
             display: flex;
             flex-direction: column;
+            gap: 15px;
             min-height: 100vh;
-            gap: 15px; 
         }
 
-        header, main, footer {
-            background-color:LightSteelBlue; 
-            border: 2px solid #7b2cbf; 
+        /* Базовий стиль для всіх рамок за ескізом */
+        .box {
+            background-color: #f3d1f4;
+            border: 2px solid #7b2cbf;
             border-radius: 15px;
-            padding: 20px;
+            padding: 18px;
         }
 
-        header {
+        /* Верхня шапка */
+        header.box {
             text-align: center;
         }
 
         header h1 {
-            font-size: 32px;
-            letter-spacing: 2px;
+            font-size: 30px;
             color: #4a0e78;
+            letter-spacing: 1px;
         }
 
-        main {
+        /* Рядок навігації: Main | My soul | ... */
+        .nav-row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-btn {
             flex: 1;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .credo {
-            font-size: 20px;
-            font-weight: bold;
-            margin-bottom: 30px;
             text-align: center;
-            color: #5a189a;
-        }
-        .content-wrapper {
-            display: flex;
-            justify-content: center;
-            align-items: stretch;
-            gap: 40px;
-            width: 100%;
-            max-width: 1000px;
-        }
-
-        .photo-box {
-            width: 280px;
-            min-height: 320px;
-            background-color: LightSteelBlue; 
-            border: 2px solid #5a189a;
-            border-radius: 20px;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            color: white;
+            text-decoration: none;
             font-weight: bold;
             font-size: 18px;
+            color: #4a0e78;
+            background-color: #f3d1f4;
+            border: 2px solid #7b2cbf;
+            border-radius: 15px;
+            padding: 12px;
+        }
+
+        .nav-btn:hover,
+        .nav-btn.active {
+            background-color: #e0aaff;
+        }
+
+        /* Блок цитати */
+        .quote-box {
             text-align: center;
-            overflow: hidden; 
+            font-size: 20px;
+            font-style: italic;
+            font-weight: bold;
+            color: #5a189a;
         }
 
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
+        /* Великі секції з двома колонками */
+        .split-section {
+            display: flex;
+            gap: 20px;
+            align-items: stretch;
         }
 
-        .info-box {
+        .text-col {
             flex: 1;
-            background-color: #e0aaff; 
-            border-radius: 20px;
-            padding: 35px;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            gap: 25px;
-            font-size: 20px;
+            gap: 10px;
+            padding: 10px;
         }
 
-        .info-box p strong {
-            color: #3c096c;
-        }
-
-        footer {
-            text-align: center;
-            font-size: 16px;
-            font-weight: bold;
+        .text-col h2 {
+            font-size: 24px;
             color: #4a0e78;
         }
 
+        .text-col p {
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        .friends-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            font-size: 18px;
+            margin-top: 5px;
+        }
+
+        .friends-list li {
+            background-color: #e0aaff;
+            padding: 10px 15px;
+            border-radius: 12px;
+            border: 1px solid #7b2cbf;
+        }
+
+        /* Рамки під фото (*Photo*) */
+        .photo-frame {
+            flex: 1;
+            min-height: 240px;
+            background-color: #9d4edd;
+            border: 2px solid #5a189a;
+            border-radius: 18px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: bold;
+            overflow: hidden;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            min-height: 240px;
+            object-fit: cover;
+            object-position: center 20%;
+        }
+
+        /* Нижній блок */
+        footer.box {
+            text-align: center;
+            font-weight: bold;
+            color: #4a0e78;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Адаптація під телефон */
         @media (max-width: 768px) {
-            .content-wrapper {
+            .nav-row {
                 flex-direction: column;
-                align-items: center;
             }
 
-            .photo-box {
-                width: 100%;
-                max-width: 280px;
+            .split-section {
+                flex-direction: column;
             }
 
-            .info-box {
-                width: 100%;
+            .split-section.reverse-mobile {
+                flex-direction: column-reverse;
             }
         }
     </style>
 </head>
 <body>
-
-    <header>
+    <header class="box">
         <h1>Portfolio</h1>
     </header>
 
-    <main>
-        <div class="credo">MY LIFE CREDO: "Never stop at what has been achieved!"»</div>
+    <nav class="nav-row">
+        <a href="index.html" class="nav-btn">Main</a>
+        <a href="my-soul.html" class="nav-btn active">My soul</a>
+        <a href="#friends" class="nav-btn">More</a>
+    </nav>
 
-        <div class="content-wrapper">
-    
-            <div class="photo-box">
-               
-               
-            </div>
+   
+    <section class="box quote-box">
+        «Art is not a thing; it is a way»
+    </section>
 
-            <div class="info-box">
-                <p><strong>Name and surname:</strong> Kseniia Shevchun</p>
-                <p><strong>Date of birth:</strong> 28th of January 2010</p>
-                <p><strong>Place of study:</strong> Nizhyn liceum, linguistic grade</p>
-                <p><strong>Areas of Interest:</strong> drawing, languages, project managment</p>
-            </div>
+  
+    <section class="box split-section">
+        <div class="text-col">
+            <h2>Art Story</h2>
+            <p>
+                Ny life has been connected with art as long as I remember myself. I always create something, watch or learn topics that are interesting for me. To my mind, life without art doesn`t make sense at all.
+            </p>
         </div>
-    </main>
+        <div class="photo-frame">
+        <img src="art-photo1.jpg" alt="Art Story">
+            
+        </div>
+    </section>
 
-    <footer>
-        2026 © kseniia_shevchun
+    
+    <section id="friends" class="box split-section reverse-mobile">
+        <div class="photo-frame">
+         <img src="photo2.jpg" alt="Friends">
+           
+        </div>
+        <div class="text-col">
+            <h2>People</h2>
+            <ul class="friends-list">
+                <li>To my mind human needs another human to be alive. I adore all people I know and I`m really grateful to communicate with so many different people.</li>
+                
+            </ul>
+        </div>
+    </section>
+
+    <footer class="box">
+        2026 © My portfolio • My soul
     </footer>
 
 </body>
-</html>
-  <script src="script.js"></script>
-</body>
-
 </html>
