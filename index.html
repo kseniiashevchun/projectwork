@@ -38,6 +38,7 @@
             letter-spacing: 2px;
             color: #4a0e78;
         }
+    
         .nav-row {
             display: flex;
             gap: 15px;
@@ -59,6 +60,13 @@
         .nav-btn:hover,
         .nav-btn.active {
             background-color: #e0aaff;
+        }
+
+        
+        @media (max-width: 768px) {
+            .nav-row {
+                flex-direction: column;
+            }
         }
 
         main {
@@ -152,7 +160,11 @@
     <header>
         <h1>Portfolio</h1>
     </header>
-
+    <nav class="nav-row">
+        <a href="index.html" class="nav-btn active">Main</a>
+        <a href="my-soul.html" class="nav-btn">My soul</a>
+        <a href="#about" class="nav-btn">About</a>
+    </nav>
     <main>
         <div class="credo">MY LIFE CREDO: "Never stop at what has been achieved!"»</div>
 
@@ -168,6 +180,8 @@
                 <p><strong>Date of birth:</strong> 28th of January 2010</p>
                 <p><strong>Place of study:</strong> Nizhyn liceum, linguistic grade</p>
                 <p><strong>Areas of Interest:</strong> drawing, languages, project managment</p>
+         <div id="about" class="content-wrapper">
+         </div>
             </div>
         </div>
     </main>
